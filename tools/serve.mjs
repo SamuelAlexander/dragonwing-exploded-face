@@ -1,0 +1,5 @@
+// Static server for the page, the clips and three.js:  node tools/serve.mjs [port]
+import http from "node:http"; import { createReadStream, statSync } from "node:fs"; import { join, normalize, extname, resolve } from "node:path";
+const root = resolve(new URL("..", import.meta.url).pathname), T = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".jpg": "image/jpeg", ".ttf": "font/ttf", ".png": "image/png" };
+export const serve = (port = 8770) => new Promise((ok) => { const s = http.createServer((q, r) => { try { const p = join(root, normalize(decodeURIComponent(new URL(q.url, "http://x").pathname))); if (!p.startsWith(root)) throw 0; const f = statSync(p).isDirectory() ? join(p, "index.html") : p; const st = statSync(f); r.writeHead(200, { "Content-Type": T[extname(f)] || "application/octet-stream", "Content-Length": st.size, "Cache-Control": "no-store" }); createReadStream(f).pipe(r); } catch { r.writeHead(404); r.end(); } }); s.listen(port, "127.0.0.1", () => ok(s)); });
+if (process.argv[1] === new URL(import.meta.url).pathname) { const p = +(process.argv[2] || 8770); await serve(p); console.log(`http://localhost:${p}/web/`); }

@@ -1,0 +1,24 @@
+  18.1  Brows up                    Brows up 98%, - 2%                                           above rest: Brows up 0.82, Right eye closed 0.06, Mouth open 0.06
+  22.1  Frown                       - 100%                                                       above rest: Mouth open 0.26, Lips forward 0.23, Eyes closed 0.21
+  26.1  Smile, lips closed          Smile 100%                                                   above rest: Smile 0.47, Squint 0.24, Eyes closed 0.11
+  30.1  Big smile, teeth            Smile 100%                                                   above rest: Smile 0.91, Mouth open 0.37, Squint 0.33
+  34.1  Mouth wide open             Mouth open 52%, Smile 48%                                    above rest: Smile 0.74, Mouth open 0.68, Brows up 0.60
+  38.1  Kiss                        Lips forward 92%, Mouth open 8%                              above rest: Lips forward 0.95, Mouth open 0.32, Brows up 0.30
+  42.1  Lips to the left            Lips to the side 80%, - 20%                                  above rest: Lips to the side 0.40, Left eye closed 0.22, Lips forward 0.18
+  46.1  Lips to the right           - 100%                                                       above rest: Squint 0.25, Lips forward 0.16, Eyes closed 0.15
+  50.1  Eyes wide                   Brows up 95%, - 5%                                           above rest: Brows up 0.69, Eyes closed 0.26, Mouth open 0.12
+  54.1  Squint                      Squint 87%, Brows up 13%                                     above rest: Squint 0.64, Brows down 0.54, Brows up 0.53
+  58.1  Left eye, wink              Left eye closed 69%, Squint 31%                              above rest: Left eye closed 0.42, Lips to the side 0.38, Squint 0.36
+  62.1  Right eye, wink             Right eye closed 100%                                        above rest: Right eye closed 0.45, Lips to the side 0.33, Brows down 0.28
+  66.1  Blink three times           Eyes closed 56%, Brows up 43%, - 1%                          above rest: Eyes closed 0.87, Brows down 0.35, Brows up 0.32
+  71.1  Eyes only, left             - 100%                                                       above rest: Lips forward 0.11, Brows up 0.08, Mouth open 0.07
+  74.1  Eyes, right                 - 100%                                                       above rest: Lips forward 0.12, Brows up 0.08, Right eye closed 0.05
+  77.1  Eyes, up                    - 100%                                                       above rest: Lips forward 0.32, Mouth open 0.17, Eyes closed 0.16
+  80.1  Eyes, down                  - 100%                                                       above rest: Brows up 0.18, Eyes closed 0.11, Lips forward 0.08
+  84.1  Eyes in a slow circle       - 100%                                                       above rest: Lips forward 0.30, Brows up 0.20, Eyes closed 0.15
+  91.1  Head a little to the left   - 98%, Eyes closed 2%                                        above rest: Brows up 0.17, Squint 0.13, Eyes closed 0.09
+  96.1  Head a little to the right  - 100%                                                       above rest: Lips forward 0.15, Mouth open 0.08, Brows up 0.08
+ 101.1  Tilt your head left         - 100%                                                       above rest: Eyes closed 0.22, Brows up 0.13, Lips forward 0.12
+ 105.6  Tilt your head right        - 100%                                                       above rest: Squint 0.12, Lips forward 0.11, Mouth open 0.10
+ 111.1  Now count out loud, one to  Mouth open 37%, Brows up 33%, Lips forward 22%               above rest: Lips forward 0.97, Smile 0.75, Mouth open 0.72
+ 117.1  Relax                       - 79%, Eyes closed 21%                                       above rest: Eyes closed 0.71, Brows up 0.15, Left eye closed 0.10

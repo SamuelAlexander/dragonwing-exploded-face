@@ -1,0 +1,233 @@
+{
+ "what": "each model alone on NPU core 0 of the IQ-9075: tensors in, invoke, tensors out; 50 runs after 5",
+ "htp_performance_mode": "1",
+ "governor": "performance",
+ "delegate": "QAIRT 2.46.0",
+ "ai_edge_litert": "2.5.0",
+ "hottest_zone_c_after": 48.827,
+ "clip": "sample-gaze.mov",
+ "models": {
+  "depth_anything_v2": {
+   "mean_ms": 65.997,
+   "p50_ms": 66.241,
+   "p90_ms": 66.399,
+   "first_s": 0.26,
+   "inputs": 5,
+   "against_cpu": {
+    "depth_estimates": {
+     "max": 0.25649,
+     "mean": 0.01637,
+     "range": 5.94921,
+     "bad": 0
+    }
+   }
+  },
+  "sixd_repnet": {
+   "mean_ms": 5.282,
+   "p50_ms": 5.278,
+   "p90_ms": 5.31,
+   "first_s": 0.19,
+   "inputs": 5,
+   "against_cpu": {
+    "rotation_matrix": {
+     "max": 0.00087,
+     "mean": 0.00024,
+     "range": 1.48386,
+     "bad": 0
+    }
+   }
+  },
+  "hrnet_face": {
+   "mean_ms": 5.796,
+   "p50_ms": 5.788,
+   "p90_ms": 5.836,
+   "first_s": 0.18,
+   "inputs": 5,
+   "against_cpu": {
+    "heatmaps": {
+     "max": 0.00194,
+     "mean": 2e-05,
+     "range": 0.95574,
+     "bad": 0
+    }
+   }
+  },
+  "face_attrib_net": {
+   "mean_ms": 1.393,
+   "p50_ms": 1.388,
+   "p90_ms": 1.4,
+   "first_s": 0.15,
+   "inputs": 5,
+   "against_cpu": {
+    "probability": {
+     "max": 0.99998,
+     "mean": 0.58185,
+     "range": 0.99994,
+     "bad": 0
+    }
+   }
+  },
+  "facemap_3dmm": {
+   "mean_ms": 0.502,
+   "p50_ms": 0.497,
+   "p90_ms": 0.505,
+   "first_s": 0.15,
+   "inputs": 10,
+   "against_cpu": {
+    "parameters_3dmm": {
+     "max": 0.00373,
+     "mean": 0.00018,
+     "range": 7.31062,
+     "bad": 0
+    }
+   }
+  },
+  "eyegaze": {
+   "mean_ms": 2.423,
+   "p50_ms": 2.423,
+   "p90_ms": 2.473,
+   "first_s": 0.15,
+   "inputs": 10,
+   "against_cpu": {
+    "heatmaps": {
+     "max": 0.00849,
+     "mean": 5e-05,
+     "range": 1.07371,
+     "bad": 0
+    },
+    "landmarks": {
+     "max": 0.17308,
+     "mean": 0.04099,
+     "range": 57.32907,
+     "bad": 0
+    },
+    "gaze_pitchyaw": {
+     "max": 0.00166,
+     "mean": 0.00119,
+     "range": 0.88865,
+     "bad": 0
+    }
+   }
+  },
+  "face_det_lite": {
+   "mean_ms": 4.244,
+   "p50_ms": 4.239,
+   "p90_ms": 4.283,
+   "first_s": 0.14,
+   "inputs": 10,
+   "against_cpu": {
+    "heatmap": {
+     "max": 0.10371,
+     "mean": 0.0155,
+     "range": 8.17175,
+     "bad": 0
+    },
+    "bbox": {
+     "max": 2.76608,
+     "mean": 0.16902,
+     "range": 74.86306,
+     "bad": 0
+    },
+    "landmark": {
+     "max": 1.01868,
+     "mean": 0.04544,
+     "range": 41.24271,
+     "bad": 0
+    }
+   }
+  },
+  "mobile_facenet": {
+   "mean_ms": 1.595,
+   "p50_ms": 1.592,
+   "p90_ms": 1.61,
+   "first_s": 0.15,
+   "inputs": 5,
+   "against_cpu": {
+    "embeddings": {
+     "max": 0.03606,
+     "mean": 0.0087,
+     "range": 19.10057,
+     "bad": 0
+    }
+   }
+  },
+  "google_face_landmarks": {
+   "mean_ms": 0.753,
+   "p50_ms": 0.751,
+   "p90_ms": 0.762,
+   "first_s": 0.14,
+   "inputs": 15,
+   "against_cpu": {
+    "Identity": {
+     "max": 0.0997,
+     "mean": 0.02258,
+     "range": 248.78764,
+     "bad": 0
+    },
+    "Identity_1": {
+     "max": 0.01795,
+     "mean": 0.01795,
+     "range": 0.0,
+     "bad": 0
+    },
+    "Identity_2": {
+     "max": 0.0036,
+     "mean": 0.0036,
+     "range": 0.0,
+     "bad": 0
+    }
+   }
+  },
+  "mediapipe_face_landmarks": {
+   "mean_ms": 0.401,
+   "p50_ms": 0.399,
+   "p90_ms": 0.416,
+   "first_s": 0.14,
+   "inputs": 15,
+   "against_cpu": {
+    "scores": {
+     "max": 0.0,
+     "mean": 0.0,
+     "range": 0.0,
+     "bad": 0
+    },
+    "landmarks": {
+     "max": 0.00038,
+     "mean": 9e-05,
+     "range": 0.98754,
+     "bad": 0
+    }
+   }
+  },
+  "face_blendshapes": {
+   "mean_ms": 0.67,
+   "p50_ms": 0.669,
+   "p90_ms": 0.681,
+   "first_s": 0.14,
+   "inputs": 5,
+   "against_cpu": {
+    "StatefulPartitionedCall:0": {
+     "max": 0.02329,
+     "mean": 0.00225,
+     "range": 0.94628,
+     "bad": 0
+    }
+   }
+  },
+  "mediapipe_selfie": {
+   "mean_ms": 1.062,
+   "p50_ms": 1.058,
+   "p90_ms": 1.086,
+   "first_s": 0.15,
+   "inputs": 5,
+   "against_cpu": {
+    "mask": {
+     "max": 0.23821,
+     "mean": 0.00059,
+     "range": 1.0,
+     "bad": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1660 @@
+{
+ "unit": "percent of the distance between the eye centers",
+ "limits": {
+  "MediaPipe mesh / FaceMap 68": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "MediaPipe mesh / HRNetFace": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "MediaPipe mesh / EyeGaze": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "FaceMap 68 / HRNetFace": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "FaceMap 68 / EyeGaze": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "HRNetFace / EyeGaze": {
+   "median": 6.0,
+   "p95": 12.0
+  },
+  "MediaPipe mesh / Face-Det-Lite": {
+   "median": 10.0,
+   "p95": 25.0
+  },
+  "FaceMap 68 / Face-Det-Lite": {
+   "median": 10.0,
+   "p95": 25.0
+  },
+  "HRNetFace / Face-Det-Lite": {
+   "median": 10.0,
+   "p95": 25.0
+  },
+  "EyeGaze / Face-Det-Lite": {
+   "median": 10.0,
+   "p95": 25.0
+  }
+ },
+ "max_lag_frames": 1.0,
+ "clips": {
+  "sample-gaze": {
+   "frames": 567,
+   "frames_with_a_face": 567,
+   "eye_distance_px": 241.0,
+   "raw": {
+    "MediaPipe mesh / FaceMap 68": {
+     "median": 4.68,
+     "p95": 9.92,
+     "points": {
+      "chin": {
+       "median": 8.82,
+       "p95": 16.97
+      },
+      "eye L inner": {
+       "median": 2.88,
+       "p95": 5.55
+      },
+      "eye L outer": {
+       "median": 8.2,
+       "p95": 9.78
+      },
+      "eye R inner": {
+       "median": 3.36,
+       "p95": 5.74
+      },
+      "eye R outer": {
+       "median": 8.31,
+       "p95": 10.24
+      },
+      "mouth L": {
+       "median": 3.27,
+       "p95": 4.98
+      },
+      "mouth R": {
+       "median": 4.01,
+       "p95": 6.72
+      },
+      "nose, iBUG 30": {
+       "median": 4.04,
+       "p95": 7.18
+      }
+     }
+    },
+    "MediaPipe mesh / HRNetFace": {
+     "median": 3.66,
+     "p95": 6.94,
+     "points": {
+      "chin": {
+       "median": 5.28,
+       "p95": 16.53
+      },
+      "eye L inner": {
+       "median": 2.87,
+       "p95": 5.17
+      },
+      "eye L outer": {
+       "median": 2.85,
+       "p95": 5.88
+      },
+      "eye R inner": {
+       "median": 1.47,
+       "p95": 3.19
+      },
+      "eye R outer": {
+       "median": 3.07,
+       "p95": 5.29
+      },
+      "mouth L": {
+       "median": 3.92,
+       "p95": 5.33
+      },
+      "mouth R": {
+       "median": 4.62,
+       "p95": 6.61
+      },
+      "nose tip": {
+       "median": 5.13,
+       "p95": 7.75
+      }
+     }
+    },
+    "MediaPipe mesh / EyeGaze": {
+     "median": 3.67,
+     "p95": 6.61,
+     "points": {
+      "eye L inner": {
+       "median": 4.19,
+       "p95": 6.6
+      },
+      "eye L outer": {
+       "median": 3.31,
+       "p95": 5.55
+      },
+      "eye R inner": {
+       "median": 3.94,
+       "p95": 7.96
+      },
+      "eye R outer": {
+       "median": 3.4,
+       "p95": 4.9
+      }
+     }
+    },
+    "MediaPipe mesh / Face-Det-Lite": {
+     "median": 7.69,
+     "p95": 17.43,
+     "points": {
+      "eye L": {
+       "median": 6.53,
+       "p95": 9.61
+      },
+      "eye R": {
+       "median": 3.37,
+       "p95": 6.3
+      },
+      "mouth L": {
+       "median": 14.51,
+       "p95": 20.5
+      },
+      "mouth R": {
+       "median": 9.09,
+       "p95": 15.14
+      },
+      "nose tip": {
+       "median": 8.93,
+       "p95": 13.69
+      }
+     }
+    },
+    "FaceMap 68 / HRNetFace": {
+     "median": 4.01,
+     "p95": 8.89,
+     "points": {
+      "chin": {
+       "median": 5.29,
+       "p95": 10.89
+      },
+      "eye L inner": {
+       "median": 1.45,
+       "p95": 4.22
+      },
+      "eye L outer": {
+       "median": 7.6,
+       "p95": 10.36
+      },
+      "eye R inner": {
+       "median": 2.55,
+       "p95": 4.91
+      },
+      "eye R outer": {
+       "median": 7.18,
+       "p95": 9.72
+      },
+      "mouth L": {
+       "median": 2.04,
+       "p95": 4.61
+      },
+      "mouth R": {
+       "median": 3.6,
+       "p95": 6.6
+      }
+     }
+    },
+    "FaceMap 68 / EyeGaze": {
+     "median": 4.91,
+     "p95": 9.15,
+     "points": {
+      "eye L inner": {
+       "median": 2.83,
+       "p95": 6.73
+      },
+      "eye L outer": {
+       "median": 5.86,
+       "p95": 9.62
+      },
+      "eye R inner": {
+       "median": 3.9,
+       "p95": 7.11
+      },
+      "eye R outer": {
+       "median": 7.12,
+       "p95": 10.18
+      }
+     }
+    },
+    "FaceMap 68 / Face-Det-Lite": {
+     "median": 7.21,
+     "p95": 20.71,
+     "points": {
+      "eye L": {
+       "median": 3.24,
+       "p95": 7.13
+      },
+      "eye R": {
+       "median": 5.89,
+       "p95": 9.5
+      },
+      "mouth L": {
+       "median": 17.15,
+       "p95": 22.75
+      },
+      "mouth R": {
+       "median": 8.55,
+       "p95": 17.3
+      }
+     }
+    },
+    "HRNetFace / EyeGaze": {
+     "median": 2.17,
+     "p95": 5.84,
+     "points": {
+      "eye L inner": {
+       "median": 2.34,
+       "p95": 4.81
+      },
+      "eye L outer": {
+       "median": 2.12,
+       "p95": 5.18
+      },
+      "eye R inner": {
+       "median": 3.83,
+       "p95": 6.18
+      },
+      "eye R outer": {
+       "median": 1.28,
+       "p95": 3.8
+      },
+      "iris L": {
+       "median": 1.37,
+       "p95": 7.64
+      },
+      "iris R": {
+       "median": 1.82,
+       "p95": 5.32
+      }
+     }
+    },
+    "HRNetFace / Face-Det-Lite": {
+     "median": 7.49,
+     "p95": 21.06,
+     "points": {
+      "eye L": {
+       "median": 6.57,
+       "p95": 9.74
+      },
+      "eye R": {
+       "median": 2.97,
+       "p95": 5.91
+      },
+      "mouth L": {
+       "median": 17.84,
+       "p95": 24.22
+      },
+      "mouth R": {
+       "median": 12.57,
+       "p95": 18.81
+      },
+      "nose tip": {
+       "median": 6.02,
+       "p95": 10.44
+      }
+     }
+    },
+    "EyeGaze / Face-Det-Lite": {
+     "median": 4.9,
+     "p95": 9.42,
+     "points": {
+      "eye L": {
+       "median": 6.7,
+       "p95": 10.1
+      },
+      "eye R": {
+       "median": 3.46,
+       "p95": 7.05
+      }
+     }
+    }
+   },
+   "smoothed": {
+    "MediaPipe mesh / FaceMap 68": {
+     "median": 4.65,
+     "p95": 9.81,
+     "points": {
+      "chin": {
+       "median": 8.81,
+       "p95": 16.68
+      },
+      "eye L inner": {
+       "median": 2.87,
+       "p95": 5.76
+      },
+      "eye L outer": {
+       "median": 8.15,
+       "p95": 9.68
+      },
+      "eye R inner": {
+       "median": 3.38,
+       "p95": 5.6
+      },
+      "eye R outer": {
+       "median": 8.35,
+       "p95": 10.1
+      },
+      "mouth L": {
+       "median": 3.18,
+       "p95": 5.07
+      },
+      "mouth R": {
+       "median": 3.94,
+       "p95": 6.66
+      },
+      "nose, iBUG 30": {
+       "median": 4.11,
+       "p95": 7.11
+      }
+     }
+    },
+    "MediaPipe mesh / HRNetFace": {
+     "median": 3.66,
+     "p95": 6.84,
+     "points": {
+      "chin": {
+       "median": 5.21,
+       "p95": 17.54
+      },
+      "eye L inner": {
+       "median": 2.81,
+       "p95": 5.25
+      },
+      "eye L outer": {
+       "median": 2.83,
+       "p95": 6.14
+      },
+      "eye R inner": {
+       "median": 1.45,
+       "p95": 3.1
+      },
+      "eye R outer": {
+       "median": 3.04,
+       "p95": 5.54
+      },
+      "mouth L": {
+       "median": 3.94,
+       "p95": 5.2
+      },
+      "mouth R": {
+       "median": 4.58,
+       "p95": 6.5
+      },
+      "nose tip": {
+       "median": 5.11,
+       "p95": 7.62
+      }
+     }
+    },
+    "MediaPipe mesh / EyeGaze": {
+     "median": 3.59,
+     "p95": 6.61,
+     "points": {
+      "eye L inner": {
+       "median": 4.05,
+       "p95": 6.68
+      },
+      "eye L outer": {
+       "median": 3.26,
+       "p95": 5.08
+      },
+      "eye R inner": {
+       "median": 3.75,
+       "p95": 7.78
+      },
+      "eye R outer": {
+       "median": 3.38,
+       "p95": 4.79
+      }
+     }
+    },
+    "MediaPipe mesh / Face-Det-Lite": {
+     "median": 7.69,
+     "p95": 17.21,
+     "points": {
+      "eye L": {
+       "median": 6.41,
+       "p95": 9.34
+      },
+      "eye R": {
+       "median": 3.15,
+       "p95": 6.16
+      },
+      "mouth L": {
+       "median": 14.48,
+       "p95": 20.5
+      },
+      "mouth R": {
+       "median": 8.96,
+       "p95": 14.9
+      },
+      "nose tip": {
+       "median": 8.89,
+       "p95": 13.34
+      }
+     }
+    },
+    "FaceMap 68 / HRNetFace": {
+     "median": 3.95,
+     "p95": 8.77,
+     "points": {
+      "chin": {
+       "median": 5.25,
+       "p95": 10.76
+      },
+      "eye L inner": {
+       "median": 1.45,
+       "p95": 4.06
+      },
+      "eye L outer": {
+       "median": 7.6,
+       "p95": 10.13
+      },
+      "eye R inner": {
+       "median": 2.56,
+       "p95": 4.9
+      },
+      "eye R outer": {
+       "median": 7.23,
+       "p95": 9.58
+      },
+      "mouth L": {
+       "median": 1.97,
+       "p95": 4.53
+      },
+      "mouth R": {
+       "median": 3.67,
+       "p95": 6.44
+      }
+     }
+    },
+    "FaceMap 68 / EyeGaze": {
+     "median": 4.9,
+     "p95": 8.82,
+     "points": {
+      "eye L inner": {
+       "median": 2.84,
+       "p95": 5.57
+      },
+      "eye L outer": {
+       "median": 5.79,
+       "p95": 9.43
+      },
+      "eye R inner": {
+       "median": 3.88,
+       "p95": 7.01
+      },
+      "eye R outer": {
+       "median": 7.1,
+       "p95": 9.72
+      }
+     }
+    },
+    "FaceMap 68 / Face-Det-Lite": {
+     "median": 7.1,
+     "p95": 20.64,
+     "points": {
+      "eye L": {
+       "median": 3.14,
+       "p95": 7.02
+      },
+      "eye R": {
+       "median": 5.82,
+       "p95": 9.27
+      },
+      "mouth L": {
+       "median": 16.93,
+       "p95": 22.52
+      },
+      "mouth R": {
+       "median": 8.5,
+       "p95": 16.42
+      }
+     }
+    },
+    "HRNetFace / EyeGaze": {
+     "median": 2.13,
+     "p95": 5.6,
+     "points": {
+      "eye L inner": {
+       "median": 2.32,
+       "p95": 4.47
+      },
+      "eye L outer": {
+       "median": 2.11,
+       "p95": 5.06
+      },
+      "eye R inner": {
+       "median": 3.76,
+       "p95": 6.19
+      },
+      "eye R outer": {
+       "median": 1.11,
+       "p95": 3.17
+      },
+      "iris L": {
+       "median": 1.44,
+       "p95": 7.46
+      },
+      "iris R": {
+       "median": 1.8,
+       "p95": 5.46
+      }
+     }
+    },
+    "HRNetFace / Face-Det-Lite": {
+     "median": 7.38,
+     "p95": 20.95,
+     "points": {
+      "eye L": {
+       "median": 6.58,
+       "p95": 9.63
+      },
+      "eye R": {
+       "median": 2.91,
+       "p95": 5.58
+      },
+      "mouth L": {
+       "median": 17.74,
+       "p95": 24.16
+      },
+      "mouth R": {
+       "median": 12.61,
+       "p95": 18.45
+      },
+      "nose tip": {
+       "median": 5.89,
+       "p95": 10.08
+      }
+     }
+    },
+    "EyeGaze / Face-Det-Lite": {
+     "median": 4.77,
+     "p95": 9.01,
+     "points": {
+      "eye L": {
+       "median": 6.64,
+       "p95": 9.58
+      },
+      "eye R": {
+       "median": 3.32,
+       "p95": 6.88
+      }
+     }
+    }
+   },
+   "smoothing": {
+    "box": {
+     "jitter_raw": 1.346,
+     "jitter_smooth": 0.609,
+     "lag_frames_fast_move": 0.4
+    },
+    "five": {
+     "jitter_raw": 0.872,
+     "jitter_smooth": 0.334,
+     "lag_frames_fast_move": 0.3
+    },
+    "mesh": {
+     "jitter_raw": 0.232,
+     "jitter_smooth": 0.093,
+     "lag_frames_fast_move": 0.3,
+     "lag_frames_blink_lids": 0.25
+    },
+    "p68": {
+     "jitter_raw": 0.329,
+     "jitter_smooth": 0.097,
+     "lag_frames_fast_move": 0.4
+    },
+    "hr": {
+     "jitter_raw": 0.304,
+     "jitter_smooth": 0.099,
+     "lag_frames_fast_move": 0.35
+    },
+    "eyes": {
+     "jitter_raw": 0.643,
+     "jitter_smooth": 0.338,
+     "lag_frames_fast_move": 0.3,
+     "lag_frames_blink_lids": 0.25
+    },
+    "gaze": {
+     "step_deg_raw": 2.0,
+     "step_deg_smooth": 0.84,
+     "lag_frames_fast_move": 0.25
+    },
+    "rot": {
+     "step_deg_raw": 0.19,
+     "step_deg_smooth": 0.11,
+     "lag_frames_fast_move": 0.5
+    }
+   },
+   "identity_cosine": {
+    "pairs_median": 0.914,
+    "pairs_p5": 0.781,
+    "pairs_min": 0.588,
+    "to_mean_min": 0.777
+   },
+   "windows": {
+    "fast": [
+     187,
+     203
+    ],
+    "still": [
+     82,
+     112
+    ],
+    "blink": [
+     323,
+     339
+    ],
+    "fast_frame": 195,
+    "blink_frame": 331,
+    "turn_frame": 280,
+    "speed_px": 13.2,
+    "yaw_deg": 29.9
+   },
+   "overlay_frames": [
+    5,
+    55,
+    106,
+    156,
+    195,
+    280,
+    331,
+    358,
+    409,
+    459,
+    510,
+    561
+   ],
+   "checks": [
+    {
+     "check": "MediaPipe mesh / FaceMap 68 median %",
+     "measured": 4.65,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / FaceMap 68 p95 %",
+     "measured": 9.81,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / HRNetFace median %",
+     "measured": 3.66,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / HRNetFace p95 %",
+     "measured": 6.84,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / EyeGaze median %",
+     "measured": 3.59,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / EyeGaze p95 %",
+     "measured": 6.61,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / HRNetFace median %",
+     "measured": 3.95,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / HRNetFace p95 %",
+     "measured": 8.77,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / EyeGaze median %",
+     "measured": 4.9,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / EyeGaze p95 %",
+     "measured": 8.82,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / EyeGaze median %",
+     "measured": 2.13,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / EyeGaze p95 %",
+     "measured": 5.6,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / Face-Det-Lite median %",
+     "measured": 7.69,
+     "limit": 10.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / Face-Det-Lite p95 %",
+     "measured": 17.21,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / Face-Det-Lite median %",
+     "measured": 7.1,
+     "limit": 10.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / Face-Det-Lite p95 %",
+     "measured": 20.64,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / Face-Det-Lite median %",
+     "measured": 7.38,
+     "limit": 10.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / Face-Det-Lite p95 %",
+     "measured": 20.95,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "EyeGaze / Face-Det-Lite median %",
+     "measured": 4.77,
+     "limit": 10.0,
+     "ok": true
+    },
+    {
+     "check": "EyeGaze / Face-Det-Lite p95 %",
+     "measured": 9.01,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "lag box frames",
+     "measured": 0.4,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag five frames",
+     "measured": 0.3,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag mesh frames",
+     "measured": 0.3,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag p68 frames",
+     "measured": 0.4,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag hr frames",
+     "measured": 0.35,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag eyes frames",
+     "measured": 0.3,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag mesh blink frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag eyes blink frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    }
+   ]
+  },
+  "sample02": {
+   "frames": 648,
+   "frames_with_a_face": 648,
+   "eye_distance_px": 126.0,
+   "raw": {
+    "MediaPipe mesh / FaceMap 68": {
+     "median": 4.61,
+     "p95": 14.13,
+     "points": {
+      "chin": {
+       "median": 11.48,
+       "p95": 19.62
+      },
+      "eye L inner": {
+       "median": 4.15,
+       "p95": 5.7
+      },
+      "eye L outer": {
+       "median": 6.22,
+       "p95": 8.46
+      },
+      "eye R inner": {
+       "median": 4.03,
+       "p95": 5.18
+      },
+      "eye R outer": {
+       "median": 5.68,
+       "p95": 7.58
+      },
+      "mouth L": {
+       "median": 2.74,
+       "p95": 5.35
+      },
+      "mouth R": {
+       "median": 3.48,
+       "p95": 6.89
+      },
+      "nose, iBUG 30": {
+       "median": 4.59,
+       "p95": 10.77
+      }
+     }
+    },
+    "MediaPipe mesh / HRNetFace": {
+     "median": 3.64,
+     "p95": 12.32,
+     "points": {
+      "chin": {
+       "median": 8.34,
+       "p95": 24.17
+      },
+      "eye L inner": {
+       "median": 3.96,
+       "p95": 6.45
+      },
+      "eye L outer": {
+       "median": 2.49,
+       "p95": 7.86
+      },
+      "eye R inner": {
+       "median": 1.39,
+       "p95": 3.45
+      },
+      "eye R outer": {
+       "median": 3.64,
+       "p95": 6.5
+      },
+      "mouth L": {
+       "median": 3.21,
+       "p95": 5.81
+      },
+      "mouth R": {
+       "median": 4.12,
+       "p95": 7.08
+      },
+      "nose tip": {
+       "median": 4.68,
+       "p95": 9.73
+      }
+     }
+    },
+    "MediaPipe mesh / EyeGaze": {
+     "median": 3.87,
+     "p95": 7.44,
+     "points": {
+      "eye L inner": {
+       "median": 3.97,
+       "p95": 8.51
+      },
+      "eye L outer": {
+       "median": 3.43,
+       "p95": 4.94
+      },
+      "eye R inner": {
+       "median": 4.82,
+       "p95": 8.12
+      },
+      "eye R outer": {
+       "median": 3.73,
+       "p95": 5.07
+      }
+     }
+    },
+    "MediaPipe mesh / Face-Det-Lite": {
+     "median": 10.15,
+     "p95": 21.23,
+     "points": {
+      "eye L": {
+       "median": 7.47,
+       "p95": 17.5
+      },
+      "eye R": {
+       "median": 5.06,
+       "p95": 13.26
+      },
+      "mouth L": {
+       "median": 15.07,
+       "p95": 30.5
+      },
+      "mouth R": {
+       "median": 11.99,
+       "p95": 16.2
+      },
+      "nose tip": {
+       "median": 10.17,
+       "p95": 25.27
+      }
+     }
+    },
+    "FaceMap 68 / HRNetFace": {
+     "median": 3.65,
+     "p95": 12.72,
+     "points": {
+      "chin": {
+       "median": 10.52,
+       "p95": 16.89
+      },
+      "eye L inner": {
+       "median": 2.45,
+       "p95": 3.88
+      },
+      "eye L outer": {
+       "median": 8.12,
+       "p95": 10.02
+      },
+      "eye R inner": {
+       "median": 3.24,
+       "p95": 4.12
+      },
+      "eye R outer": {
+       "median": 6.16,
+       "p95": 8.36
+      },
+      "mouth L": {
+       "median": 1.31,
+       "p95": 3.22
+      },
+      "mouth R": {
+       "median": 2.08,
+       "p95": 6.62
+      }
+     }
+    },
+    "FaceMap 68 / EyeGaze": {
+     "median": 3.49,
+     "p95": 6.85,
+     "points": {
+      "eye L inner": {
+       "median": 3.54,
+       "p95": 6.76
+      },
+      "eye L outer": {
+       "median": 4.07,
+       "p95": 7.55
+      },
+      "eye R inner": {
+       "median": 2.39,
+       "p95": 5.87
+      },
+      "eye R outer": {
+       "median": 3.6,
+       "p95": 7.22
+      }
+     }
+    },
+    "FaceMap 68 / Face-Det-Lite": {
+     "median": 10.7,
+     "p95": 20.99,
+     "points": {
+      "eye L": {
+       "median": 5.78,
+       "p95": 14.16
+      },
+      "eye R": {
+       "median": 4.68,
+       "p95": 14.2
+      },
+      "mouth L": {
+       "median": 16.97,
+       "p95": 32.48
+      },
+      "mouth R": {
+       "median": 13.68,
+       "p95": 18.75
+      }
+     }
+    },
+    "HRNetFace / EyeGaze": {
+     "median": 3.18,
+     "p95": 7.01,
+     "points": {
+      "eye L inner": {
+       "median": 2.61,
+       "p95": 6.65
+      },
+      "eye L outer": {
+       "median": 5.08,
+       "p95": 9.79
+      },
+      "eye R inner": {
+       "median": 4.31,
+       "p95": 7.32
+      },
+      "eye R outer": {
+       "median": 2.95,
+       "p95": 6.32
+      },
+      "iris L": {
+       "median": 1.8,
+       "p95": 7.03
+      },
+      "iris R": {
+       "median": 2.16,
+       "p95": 4.0
+      }
+     }
+    },
+    "HRNetFace / Face-Det-Lite": {
+     "median": 10.89,
+     "p95": 21.82,
+     "points": {
+      "eye L": {
+       "median": 9.11,
+       "p95": 18.23
+      },
+      "eye R": {
+       "median": 4.84,
+       "p95": 13.8
+      },
+      "mouth L": {
+       "median": 17.47,
+       "p95": 33.77
+      },
+      "mouth R": {
+       "median": 14.5,
+       "p95": 19.16
+      },
+      "nose tip": {
+       "median": 7.73,
+       "p95": 22.68
+      }
+     }
+    },
+    "EyeGaze / Face-Det-Lite": {
+     "median": 6.41,
+     "p95": 15.04,
+     "points": {
+      "eye L": {
+       "median": 7.18,
+       "p95": 16.36
+      },
+      "eye R": {
+       "median": 5.14,
+       "p95": 13.25
+      }
+     }
+    }
+   },
+   "smoothed": {
+    "MediaPipe mesh / FaceMap 68": {
+     "median": 4.55,
+     "p95": 14.07,
+     "points": {
+      "chin": {
+       "median": 11.35,
+       "p95": 19.47
+      },
+      "eye L inner": {
+       "median": 4.18,
+       "p95": 5.68
+      },
+      "eye L outer": {
+       "median": 6.17,
+       "p95": 8.53
+      },
+      "eye R inner": {
+       "median": 4.05,
+       "p95": 5.16
+      },
+      "eye R outer": {
+       "median": 5.69,
+       "p95": 7.52
+      },
+      "mouth L": {
+       "median": 2.71,
+       "p95": 5.23
+      },
+      "mouth R": {
+       "median": 3.55,
+       "p95": 6.73
+      },
+      "nose, iBUG 30": {
+       "median": 4.57,
+       "p95": 10.73
+      }
+     }
+    },
+    "MediaPipe mesh / HRNetFace": {
+     "median": 3.64,
+     "p95": 12.22,
+     "points": {
+      "chin": {
+       "median": 8.65,
+       "p95": 24.09
+      },
+      "eye L inner": {
+       "median": 3.96,
+       "p95": 6.57
+      },
+      "eye L outer": {
+       "median": 2.44,
+       "p95": 7.85
+      },
+      "eye R inner": {
+       "median": 1.38,
+       "p95": 3.47
+      },
+      "eye R outer": {
+       "median": 3.65,
+       "p95": 6.33
+      },
+      "mouth L": {
+       "median": 3.22,
+       "p95": 5.84
+      },
+      "mouth R": {
+       "median": 4.2,
+       "p95": 7.21
+      },
+      "nose tip": {
+       "median": 4.66,
+       "p95": 9.64
+      }
+     }
+    },
+    "MediaPipe mesh / EyeGaze": {
+     "median": 3.81,
+     "p95": 7.35,
+     "points": {
+      "eye L inner": {
+       "median": 3.91,
+       "p95": 8.55
+      },
+      "eye L outer": {
+       "median": 3.4,
+       "p95": 4.74
+      },
+      "eye R inner": {
+       "median": 4.63,
+       "p95": 8.05
+      },
+      "eye R outer": {
+       "median": 3.7,
+       "p95": 4.89
+      }
+     }
+    },
+    "MediaPipe mesh / Face-Det-Lite": {
+     "median": 10.15,
+     "p95": 20.86,
+     "points": {
+      "eye L": {
+       "median": 7.45,
+       "p95": 17.69
+      },
+      "eye R": {
+       "median": 4.94,
+       "p95": 12.82
+      },
+      "mouth L": {
+       "median": 14.94,
+       "p95": 30.5
+      },
+      "mouth R": {
+       "median": 12.01,
+       "p95": 15.99
+      },
+      "nose tip": {
+       "median": 10.25,
+       "p95": 24.42
+      }
+     }
+    },
+    "FaceMap 68 / HRNetFace": {
+     "median": 3.61,
+     "p95": 12.3,
+     "points": {
+      "chin": {
+       "median": 9.96,
+       "p95": 16.36
+      },
+      "eye L inner": {
+       "median": 2.4,
+       "p95": 3.87
+      },
+      "eye L outer": {
+       "median": 8.11,
+       "p95": 9.87
+      },
+      "eye R inner": {
+       "median": 3.21,
+       "p95": 4.02
+      },
+      "eye R outer": {
+       "median": 6.19,
+       "p95": 8.22
+      },
+      "mouth L": {
+       "median": 1.26,
+       "p95": 3.06
+      },
+      "mouth R": {
+       "median": 2.03,
+       "p95": 6.57
+      }
+     }
+    },
+    "FaceMap 68 / EyeGaze": {
+     "median": 3.43,
+     "p95": 6.52,
+     "points": {
+      "eye L inner": {
+       "median": 3.63,
+       "p95": 6.5
+      },
+      "eye L outer": {
+       "median": 4.03,
+       "p95": 7.68
+      },
+      "eye R inner": {
+       "median": 2.29,
+       "p95": 5.43
+      },
+      "eye R outer": {
+       "median": 3.6,
+       "p95": 6.68
+      }
+     }
+    },
+    "FaceMap 68 / Face-Det-Lite": {
+     "median": 10.76,
+     "p95": 20.66,
+     "points": {
+      "eye L": {
+       "median": 5.72,
+       "p95": 14.15
+      },
+      "eye R": {
+       "median": 4.55,
+       "p95": 13.69
+      },
+      "mouth L": {
+       "median": 16.84,
+       "p95": 32.66
+      },
+      "mouth R": {
+       "median": 13.88,
+       "p95": 18.28
+      }
+     }
+    },
+    "HRNetFace / EyeGaze": {
+     "median": 3.16,
+     "p95": 6.86,
+     "points": {
+      "eye L inner": {
+       "median": 2.53,
+       "p95": 6.65
+      },
+      "eye L outer": {
+       "median": 5.1,
+       "p95": 9.67
+      },
+      "eye R inner": {
+       "median": 4.23,
+       "p95": 7.03
+      },
+      "eye R outer": {
+       "median": 2.91,
+       "p95": 6.17
+      },
+      "iris L": {
+       "median": 1.75,
+       "p95": 6.88
+      },
+      "iris R": {
+       "median": 2.18,
+       "p95": 3.81
+      }
+     }
+    },
+    "HRNetFace / Face-Det-Lite": {
+     "median": 10.79,
+     "p95": 21.47,
+     "points": {
+      "eye L": {
+       "median": 9.09,
+       "p95": 17.95
+      },
+      "eye R": {
+       "median": 4.68,
+       "p95": 13.38
+      },
+      "mouth L": {
+       "median": 17.4,
+       "p95": 33.82
+      },
+      "mouth R": {
+       "median": 14.49,
+       "p95": 19.06
+      },
+      "nose tip": {
+       "median": 7.58,
+       "p95": 21.79
+      }
+     }
+    },
+    "EyeGaze / Face-Det-Lite": {
+     "median": 6.25,
+     "p95": 14.7,
+     "points": {
+      "eye L": {
+       "median": 7.15,
+       "p95": 16.5
+      },
+      "eye R": {
+       "median": 4.99,
+       "p95": 13.54
+      }
+     }
+    }
+   },
+   "smoothing": {
+    "box": {
+     "jitter_raw": 0.816,
+     "jitter_smooth": 0.379,
+     "lag_frames_fast_move": 0.25
+    },
+    "five": {
+     "jitter_raw": 0.67,
+     "jitter_smooth": 0.292,
+     "lag_frames_fast_move": 0.25
+    },
+    "mesh": {
+     "jitter_raw": 0.092,
+     "jitter_smooth": 0.025,
+     "lag_frames_fast_move": 0.2,
+     "lag_frames_blink_lids": 0.2
+    },
+    "p68": {
+     "jitter_raw": 0.31,
+     "jitter_smooth": 0.091,
+     "lag_frames_fast_move": 0.25
+    },
+    "hr": {
+     "jitter_raw": 0.387,
+     "jitter_smooth": 0.149,
+     "lag_frames_fast_move": 0.25
+    },
+    "eyes": {
+     "jitter_raw": 0.49,
+     "jitter_smooth": 0.219,
+     "lag_frames_fast_move": 0.2,
+     "lag_frames_blink_lids": 0.15
+    },
+    "gaze": {
+     "step_deg_raw": 1.41,
+     "step_deg_smooth": 0.58,
+     "lag_frames_fast_move": 0.2
+    },
+    "rot": {
+     "step_deg_raw": 0.11,
+     "step_deg_smooth": 0.03,
+     "lag_frames_fast_move": 0.55
+    }
+   },
+   "identity_cosine": {
+    "pairs_median": 0.857,
+    "pairs_p5": 0.67,
+    "pairs_min": 0.509,
+    "to_mean_min": 0.702
+   },
+   "windows": {
+    "fast": [
+     557,
+     569
+    ],
+    "still": [
+     70,
+     94
+    ],
+    "blink": [
+     470,
+     482
+    ],
+    "fast_frame": 563,
+    "blink_frame": 476,
+    "turn_frame": 435,
+    "speed_px": 12.5,
+    "yaw_deg": -25.8
+   },
+   "overlay_frames": [
+    5,
+    62,
+    120,
+    178,
+    236,
+    294,
+    352,
+    435,
+    476,
+    526,
+    563,
+    642
+   ],
+   "checks": [
+    {
+     "check": "MediaPipe mesh / FaceMap 68 median %",
+     "measured": 4.55,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / FaceMap 68 p95 %",
+     "measured": 14.07,
+     "limit": 12.0,
+     "ok": false
+    },
+    {
+     "check": "MediaPipe mesh / HRNetFace median %",
+     "measured": 3.64,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / HRNetFace p95 %",
+     "measured": 12.22,
+     "limit": 12.0,
+     "ok": false
+    },
+    {
+     "check": "MediaPipe mesh / EyeGaze median %",
+     "measured": 3.81,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / EyeGaze p95 %",
+     "measured": 7.35,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / HRNetFace median %",
+     "measured": 3.61,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / HRNetFace p95 %",
+     "measured": 12.3,
+     "limit": 12.0,
+     "ok": false
+    },
+    {
+     "check": "FaceMap 68 / EyeGaze median %",
+     "measured": 3.43,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / EyeGaze p95 %",
+     "measured": 6.52,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / EyeGaze median %",
+     "measured": 3.16,
+     "limit": 6.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / EyeGaze p95 %",
+     "measured": 6.86,
+     "limit": 12.0,
+     "ok": true
+    },
+    {
+     "check": "MediaPipe mesh / Face-Det-Lite median %",
+     "measured": 10.15,
+     "limit": 10.0,
+     "ok": false
+    },
+    {
+     "check": "MediaPipe mesh / Face-Det-Lite p95 %",
+     "measured": 20.86,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "FaceMap 68 / Face-Det-Lite median %",
+     "measured": 10.76,
+     "limit": 10.0,
+     "ok": false
+    },
+    {
+     "check": "FaceMap 68 / Face-Det-Lite p95 %",
+     "measured": 20.66,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "HRNetFace / Face-Det-Lite median %",
+     "measured": 10.79,
+     "limit": 10.0,
+     "ok": false
+    },
+    {
+     "check": "HRNetFace / Face-Det-Lite p95 %",
+     "measured": 21.47,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "EyeGaze / Face-Det-Lite median %",
+     "measured": 6.25,
+     "limit": 10.0,
+     "ok": true
+    },
+    {
+     "check": "EyeGaze / Face-Det-Lite p95 %",
+     "measured": 14.7,
+     "limit": 25.0,
+     "ok": true
+    },
+    {
+     "check": "lag box frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag five frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag mesh frames",
+     "measured": 0.2,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag p68 frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag hr frames",
+     "measured": 0.25,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag eyes frames",
+     "measured": 0.2,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag mesh blink frames",
+     "measured": 0.2,
+     "limit": 1.0,
+     "ok": true
+    },
+    {
+     "check": "lag eyes blink frames",
+     "measured": 0.15,
+     "limit": 1.0,
+     "ok": true
+    }
+   ]
+  }
+ }
+}

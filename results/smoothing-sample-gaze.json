@@ -1,0 +1,290 @@
+{
+ "clip": "sample-gaze",
+ "windows": {
+  "fast": [
+   187,
+   203
+  ],
+  "still": [
+   82,
+   112
+  ],
+  "blink": [
+   323,
+   339
+  ],
+  "fast_frame": 195,
+  "blink_frame": 331,
+  "turn_frame": 280,
+  "speed_px": 13.2,
+  "yaw_deg": 29.9
+ },
+ "filters_used": {
+  "box": [
+   1.5,
+   6.0
+  ],
+  "five": [
+   1.5,
+   6.0
+  ],
+  "mesh": [
+   2.0,
+   8.0
+  ],
+  "p68": [
+   1.5,
+   6.0
+  ],
+  "v68": [
+   1.5,
+   6.0
+  ],
+  "hr": [
+   1.5,
+   6.0
+  ],
+  "eyes": [
+   2.0,
+   8.0
+  ],
+  "gaze": [
+   1.5,
+   3.0
+  ],
+  "rot": [
+   1.5,
+   6.0
+  ],
+  "mask": [
+   3.0,
+   1.0
+  ],
+  "depth": [
+   3.0,
+   1.0
+  ]
+ },
+ "sets": {
+  "heavier: speed gain / 4": {
+   "box": {
+    "jitter_raw": 1.346,
+    "jitter_smooth": 0.36,
+    "lag_frames_fast_move": 0.6
+   },
+   "five": {
+    "jitter_raw": 0.872,
+    "jitter_smooth": 0.206,
+    "lag_frames_fast_move": 0.7
+   },
+   "mesh": {
+    "jitter_raw": 0.232,
+    "jitter_smooth": 0.07,
+    "lag_frames_fast_move": 0.7,
+    "lag_frames_blink_lids": 0.5
+   },
+   "p68": {
+    "jitter_raw": 0.329,
+    "jitter_smooth": 0.071,
+    "lag_frames_fast_move": 0.9
+   },
+   "hr": {
+    "jitter_raw": 0.304,
+    "jitter_smooth": 0.072,
+    "lag_frames_fast_move": 0.8
+   },
+   "eyes": {
+    "jitter_raw": 0.643,
+    "jitter_smooth": 0.241,
+    "lag_frames_fast_move": 0.65,
+    "lag_frames_blink_lids": 0.4
+   },
+   "gaze": {
+    "step_deg_raw": 2.0,
+    "step_deg_smooth": 1.03,
+    "lag_frames_fast_move": 0.55
+   },
+   "rot": {
+    "step_deg_raw": 0.19,
+    "step_deg_smooth": 0.12,
+    "lag_frames_fast_move": 1.15
+   }
+  },
+  "heavier: speed gain / 2": {
+   "box": {
+    "jitter_raw": 1.346,
+    "jitter_smooth": 0.466,
+    "lag_frames_fast_move": 0.5
+   },
+   "five": {
+    "jitter_raw": 0.872,
+    "jitter_smooth": 0.256,
+    "lag_frames_fast_move": 0.5
+   },
+   "mesh": {
+    "jitter_raw": 0.232,
+    "jitter_smooth": 0.079,
+    "lag_frames_fast_move": 0.45,
+    "lag_frames_blink_lids": 0.35
+   },
+   "p68": {
+    "jitter_raw": 0.329,
+    "jitter_smooth": 0.081,
+    "lag_frames_fast_move": 0.6
+   },
+   "hr": {
+    "jitter_raw": 0.304,
+    "jitter_smooth": 0.083,
+    "lag_frames_fast_move": 0.55
+   },
+   "eyes": {
+    "jitter_raw": 0.643,
+    "jitter_smooth": 0.286,
+    "lag_frames_fast_move": 0.45,
+    "lag_frames_blink_lids": 0.3
+   },
+   "gaze": {
+    "step_deg_raw": 2.0,
+    "step_deg_smooth": 0.99,
+    "lag_frames_fast_move": 0.4
+   },
+   "rot": {
+    "step_deg_raw": 0.19,
+    "step_deg_smooth": 0.12,
+    "lag_frames_fast_move": 0.75
+   }
+  },
+  "used": {
+   "box": {
+    "jitter_raw": 1.346,
+    "jitter_smooth": 0.609,
+    "lag_frames_fast_move": 0.4
+   },
+   "five": {
+    "jitter_raw": 0.872,
+    "jitter_smooth": 0.334,
+    "lag_frames_fast_move": 0.3
+   },
+   "mesh": {
+    "jitter_raw": 0.232,
+    "jitter_smooth": 0.093,
+    "lag_frames_fast_move": 0.3,
+    "lag_frames_blink_lids": 0.25
+   },
+   "p68": {
+    "jitter_raw": 0.329,
+    "jitter_smooth": 0.097,
+    "lag_frames_fast_move": 0.4
+   },
+   "hr": {
+    "jitter_raw": 0.304,
+    "jitter_smooth": 0.099,
+    "lag_frames_fast_move": 0.35
+   },
+   "eyes": {
+    "jitter_raw": 0.643,
+    "jitter_smooth": 0.338,
+    "lag_frames_fast_move": 0.3,
+    "lag_frames_blink_lids": 0.25
+   },
+   "gaze": {
+    "step_deg_raw": 2.0,
+    "step_deg_smooth": 0.84,
+    "lag_frames_fast_move": 0.25
+   },
+   "rot": {
+    "step_deg_raw": 0.19,
+    "step_deg_smooth": 0.11,
+    "lag_frames_fast_move": 0.5
+   }
+  },
+  "lighter: speed gain x 2": {
+   "box": {
+    "jitter_raw": 1.346,
+    "jitter_smooth": 0.773,
+    "lag_frames_fast_move": 0.25
+   },
+   "five": {
+    "jitter_raw": 0.872,
+    "jitter_smooth": 0.436,
+    "lag_frames_fast_move": 0.2
+   },
+   "mesh": {
+    "jitter_raw": 0.232,
+    "jitter_smooth": 0.111,
+    "lag_frames_fast_move": 0.2,
+    "lag_frames_blink_lids": 0.15
+   },
+   "p68": {
+    "jitter_raw": 0.329,
+    "jitter_smooth": 0.12,
+    "lag_frames_fast_move": 0.25
+   },
+   "hr": {
+    "jitter_raw": 0.304,
+    "jitter_smooth": 0.121,
+    "lag_frames_fast_move": 0.2
+   },
+   "eyes": {
+    "jitter_raw": 0.643,
+    "jitter_smooth": 0.396,
+    "lag_frames_fast_move": 0.15,
+    "lag_frames_blink_lids": 0.15
+   },
+   "gaze": {
+    "step_deg_raw": 2.0,
+    "step_deg_smooth": 1.02,
+    "lag_frames_fast_move": 0.15
+   },
+   "rot": {
+    "step_deg_raw": 0.19,
+    "step_deg_smooth": 0.1,
+    "lag_frames_fast_move": 0.3
+   }
+  },
+  "lighter: both x 2": {
+   "box": {
+    "jitter_raw": 1.346,
+    "jitter_smooth": 0.814,
+    "lag_frames_fast_move": 0.25
+   },
+   "five": {
+    "jitter_raw": 0.872,
+    "jitter_smooth": 0.472,
+    "lag_frames_fast_move": 0.2
+   },
+   "mesh": {
+    "jitter_raw": 0.232,
+    "jitter_smooth": 0.125,
+    "lag_frames_fast_move": 0.15,
+    "lag_frames_blink_lids": 0.15
+   },
+   "p68": {
+    "jitter_raw": 0.329,
+    "jitter_smooth": 0.139,
+    "lag_frames_fast_move": 0.25
+   },
+   "hr": {
+    "jitter_raw": 0.304,
+    "jitter_smooth": 0.137,
+    "lag_frames_fast_move": 0.2
+   },
+   "eyes": {
+    "jitter_raw": 0.643,
+    "jitter_smooth": 0.418,
+    "lag_frames_fast_move": 0.15,
+    "lag_frames_blink_lids": 0.15
+   },
+   "gaze": {
+    "step_deg_raw": 2.0,
+    "step_deg_smooth": 1.15,
+    "lag_frames_fast_move": 0.15
+   },
+   "rot": {
+    "step_deg_raw": 0.19,
+    "step_deg_smooth": 0.11,
+    "lag_frames_fast_move": 0.3
+   }
+  }
+ }
+}

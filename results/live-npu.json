@@ -1,0 +1,34 @@
+{
+ "what": "live chain on the IQ-9075's NPU: camera or clip frame in to message ready, the page not included",
+ "machine": "Linux-6.8.0-1093-qcom-aarch64-with-glibc2.39",
+ "source": "exploded-readme-clip.mp4",
+ "size": "720x720",
+ "seconds": 30.0,
+ "messages_per_s": 30.0,
+ "gap_ms": {
+  "median": 33.1,
+  "p95": 39.1
+ },
+ "delay_ms": {
+  "median": 24.9,
+  "p95": 29.0
+ },
+ "depth_per_s": 10.0,
+ "median_ms": {
+  "mediapipe_selfie": 1.63,
+  "depth_anything_v2": 64.68,
+  "face_det_lite": 5.01,
+  "face landmarks": 1.18,
+  "face_blendshapes": 1.29,
+  "eyegaze (one eye)": 4.18,
+  "face_attrib_net": 5.0,
+  "facemap_3dmm": 2.61,
+  "sixd_repnet": 7.61,
+  "whole frame": 21.68
+ },
+ "load_average": 6.634765625,
+ "governor": "performance",
+ "htp_performance_mode": "1",
+ "hottest_zone_before_c": 52.8,
+ "hottest_zone_after_c": 55.6
+}

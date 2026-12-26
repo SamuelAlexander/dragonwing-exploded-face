@@ -1,0 +1,21 @@
+#!/bin/bash
+# ./verify: the project's own pass/fail check, on any computer, no board needed. The board's runs are in results/live-npu*.json.
+# Tests that need the models or the author's clips say so and are skipped without them.
+set -u; cd "$(dirname "$0")"; T=$(mktemp -d); trap 'rm -rf "$T"' EXIT; bad=0
+say() { echo "FAIL: $1"; bad=1; }
+own() { if command -v "$1" > /dev/null; then "$@"; else echo "skipped: $1 is a tool of the author's own"; fi; }
+[ -x .venv/bin/python ] || { echo "Make .venv first (README, Step 1)"; exit 1; }
+.venv/bin/python -m pytest -q -rs tests > "$T/chain" 2>&1 & A=$!          # packing, signs, layers agree with each other
+node --test tests/*.test.mjs > "$T/picture" 2>&1 & B=$!                    # layers lie on the face when closed, words, timing
+own check-claims . > "$T/claims" 2>&1 & C=$!
+own check-prose README.md > "$T/prose" 2>&1 & D=$!
+own check-visuals README.md > "$T/visuals" 2>&1 & E=$!
+own check-brand --strict images > "$T/brand" 2>&1 & F=$!
+for j in "$A:chain" "$B:picture" "$C:claims" "$D:prose" "$E:visuals" "$F:brand"; do wait "${j%%:*}" || { say "${j##*:}"; tail -30 "$T/${j##*:}"; }; grep -E "passed|failed|SKIP|^# (pass|fail|skipped)|^ℹ (pass|fail|skipped)|check-|ok" "$T/${j##*:}" | tail -8; done
+python3 - <<'P' || say "the board's numbers"
+import json
+a, b = (json.load(open(f"results/{n}.json")) for n in ("live-npu", "live-npu-page"))
+assert a["messages_per_s"] >= 29.5 and a["delay_ms"]["p95"] <= 33.3, "models: a result for every frame, within a frame's time"
+assert b["pictures_per_s"] >= 50 and not b["errs"], "page: at least 50 pictures a second, no errors"
+P
+[ $bad = 0 ] && echo "verify: pass"; exit $bad

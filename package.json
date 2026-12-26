@@ -1,0 +1,17 @@
+{
+  "name": "dragonwing-exploded-face",
+  "version": "0.1.0",
+  "description": "A face comes apart into the layers the models see",
+  "scripts": {
+    "start": "node tools/serve.mjs"
+  },
+  "keywords": [],
+  "author": "Samuel Alexander",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  },
+  "type": "module",
+  "private": true
+}

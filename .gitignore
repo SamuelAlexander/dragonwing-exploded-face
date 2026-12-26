@@ -1,0 +1,23 @@
+# internal working files (never public)
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+docs/FILMING.md
+.claude/
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# big or licensed data stays in ~/Datasets
+data/
+datasets/
+# launch kit, launch log and video masters (videos ship as release assets; launch skill)
+media/
+node_modules/
+models/*
+!models/SOURCES.md

@@ -1,0 +1,30 @@
+{
+ "what": "live chain on the Mac's CPU: camera or clip frame in to message ready, the page not included",
+ "machine": "macOS-26.6.2-arm64-arm-64bit",
+ "source": "sample-gaze.mov",
+ "size": "1280x720",
+ "seconds": 32.0,
+ "messages_per_s": 13.2,
+ "gap_ms": {
+  "median": 72.7,
+  "p95": 104.5
+ },
+ "delay_ms": {
+  "median": 89.2,
+  "p95": 125.9
+ },
+ "depth_per_s": 0.7,
+ "median_ms": {
+  "mediapipe_selfie": 4.54,
+  "face_det_lite": 24.84,
+  "face landmarks": 2.13,
+  "facemap_3dmm": 10.12,
+  "mobile_facenet": 34.96,
+  "eyegaze (one eye)": 40.28,
+  "face_attrib_net": 65.38,
+  "sixd_repnet": 181.65,
+  "whole frame": 65.04
+ },
+ "load_average": 11.64794921875,
+ "mac_idle_before_percent": 61
+}

@@ -1,0 +1,78 @@
+{
+ "what": "the page in Firefox on the IQ-9075, on a virtual 60 Hz screen, live.py on the same board. frame_to_drawn: camera frame (JPEG) there until its drawing is finished on the GPU; the camera itself and the screen come on top",
+ "gpu": "Generic Renderer",
+ "size": [
+  1920,
+  963,
+  1
+ ],
+ "view": "open",
+ "pictures_per_s": 57.1,
+ "gap_ms": {
+  "p50": 12.2,
+  "p95": 42.1
+ },
+ "results_per_s": 33.5,
+ "frame_to_drawn_ms": {
+  "n": 85,
+  "p50": 158,
+  "p95": 199.7
+ },
+ "draw_work_ms": {
+  "p50": 14.1,
+  "p95": 37.9
+ },
+ "clock_offset_ms": -0.6,
+ "steps": {
+  "new js": [
+   85,
+   10
+  ],
+  "new gpu": [
+   85,
+   9
+  ],
+  "draw js": [
+   218,
+   0.8
+  ],
+  "draw gpu": [
+   218,
+   7.1
+  ],
+  "same js": [
+   133,
+   0
+  ],
+  "same gpu": [
+   133,
+   1.5
+  ],
+  "age at arrival": [
+   92,
+   94.7
+  ],
+  "age decoded": [
+   92,
+   101.7
+  ],
+  "age on the page": [
+   92,
+   121.7
+  ]
+ },
+ "now": {
+  "t": 6.9,
+  "dir": 1,
+  "eyes": 1,
+  "open": 1,
+  "yaw": -33.50214551733314,
+  "sure": 1,
+  "size": 286.5461117594369
+ },
+ "errs": [],
+ "governor": "performance",
+ "htp_performance_mode": "1",
+ "hottest_zone_before_c": 52.8,
+ "hottest_zone_after_c": 55.6
+}

@@ -1,0 +1,13 @@
+  18.0  Head left                   - 100%                                                       above rest: Squint 0.15, Eyes closed 0.10, Right eye closed 0.07
+  20.8  Right                       - 100%                                                       above rest: Brows up 0.16, Squint 0.09, Eyes closed 0.08
+  23.8  Brows up                    Brows up 78%, - 22%                                          above rest: Brows up 0.78, Eyes closed 0.09, Right eye closed 0.06
+  26.6  Big smile                   Smile 70%, - 30%                                             above rest: Smile 0.39, Squint 0.38, Eyes closed 0.25
+  29.4  Mouth open                  Smile 100%                                                   above rest: Smile 0.81, Mouth open 0.66, Squint 0.21
+  32.2  Kiss                        Lips forward 80%, Smile 12%, - 8%                            above rest: Lips forward 0.75, Mouth open 0.27, Eyes closed 0.25
+  35.0  Eyes left                   - 100%                                                       above rest: Squint 0.11, Eyes closed 0.07, Right eye closed 0.05
+  36.3  Right                       - 100%                                                       above rest: Eyes closed 0.21, Squint 0.11, Brows down 0.08
+  37.6  Up                          - 100%                                                       above rest: Brows down 0.15, Eyes closed 0.14, Brows up 0.14
+  38.9  Down                        - 100%                                                       above rest: Brows up 0.13, Eyes closed 0.10, Squint 0.10
+  40.2  Lens                        - 79%, Eyes closed 21%                                       above rest: Eyes closed 0.87, Brows down 0.20, Squint 0.17
+  41.6  Blink twice                 - 60%, Eyes closed 40%                                       above rest: Eyes closed 0.89, Brows down 0.28, Squint 0.28
+  43.8  Smile                       Smile 49%, - 30%, Eyes closed 21%                            above rest: Eyes closed 0.82, Smile 0.38, Squint 0.26

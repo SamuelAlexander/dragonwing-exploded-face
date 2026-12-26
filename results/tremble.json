@@ -1,0 +1,41 @@
+{
+ "what": "A point's jitter is its distance to the mean of the frame before and after (a steady motion gives 0), in pixels of the 1080-line\nfilm, with the enlargement that small faces get. Only calm frames count: the face moves less than 10 % of its height a second.",
+ "clips": {
+  "sample-gaze": {
+   "calm_frames": 386,
+   "enlarged": 1.04,
+   "mesh": {
+    "median_px": 0.31,
+    "p95_px": 0.93
+   },
+   "p68": {
+    "median_px": 0.31,
+    "p95_px": 1.01
+   }
+  },
+  "sample02": {
+   "calm_frames": 337,
+   "enlarged": 1.99,
+   "mesh": {
+    "median_px": 0.26,
+    "p95_px": 1.29
+   },
+   "p68": {
+    "median_px": 0.32,
+    "p95_px": 1.38
+   }
+  },
+  "quick03": {
+   "calm_frames": 276,
+   "enlarged": 2.33,
+   "mesh": {
+    "median_px": 0.36,
+    "p95_px": 1.43
+   },
+   "p68": {
+    "median_px": 0.38,
+    "p95_px": 1.61
+   }
+  }
+ }
+}

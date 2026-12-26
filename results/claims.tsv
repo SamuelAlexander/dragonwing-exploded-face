@@ -1,0 +1,19 @@
+id	claim	kind	source	match	how
+# measured rows cite a file a program wrote (csv, json, log); a hand-made table is for the README, not a source. check-claims --help
+setup	15 minutes	estimate	-	-	4 min for environment, packages and models on the Mac, 3 min on the board (26 Dec 2026, clean copies), the rest typing and filming
+npu-delay	25 ms	measured	results/live-npu.json	"median": 24.9	live.py --npu --measure 30, a clip as the camera, 720x720, governor performance, htp_performance_mode 1, 26 Dec 2026
+npu-p95	29 ms	measured	results/live-npu.json	"p95": 29.0	the same run, 95th percentile
+npu-share	95 %	config	results/live-npu.json	"p95": 29.0	p95 written as a share
+npu-depth-ms	65 ms	measured	results/live-npu.json	"depth_anything_v2": 64.68	the same run
+npu-depth	10 times a second	measured	results/live-npu.json	"depth_per_s": 10.0	the same run
+page-ms	158 ms	measured	results/live-npu-page.json	"p50": 158	scripts/board_page.py --seconds 20: from its second pass of 6 s, which calls gl.finish() after every step (218 pictures, 85 with a new result); models running beside it
+models-mb	350 MB	derived	-	-	sum of the files fetch_models.py brought to a clean copy: 350.4 MB, 26 Dec 2026
+mac-frame	660 ms	measured	results/clip-mac.json	"whole frame": 660.44	run_clip.py on an M1 Pro, 4 threads, other jobs running (0.66 s)
+clip-s	22 seconds	config	README.md	--seconds 22	length in the README's command
+clip-min	7 minutes	derived	-	-	660 frames x 0.66 s = 436 s
+film-s	21.3 s	config	web/js/timeline.js	end: 21.3	length of the sequence
+cues-100	100 percent	measured	results/expression-moves-take.txt	Smile 100%	tools/cues.mjs on the guided take
+gaze-2	2 degrees	measured	results/gaze-cues.txt	google     -1.6   -2.0	side of the gaze at the lens, Moves take: 1.6
+gaze-4	4 degrees	measured	results/gaze-cues.txt	google     -4.3    2.4	side of the gaze at the lens, Film take: 4.3
+start-cold	19 s	measured	results/start-npu.jsonl	"start_to_ready_s": 19.1	live.py --npu from launch to its 'Open' line, models/cache empty, 26 Dec 2026
+start-cached	5 s	measured	results/start-npu.jsonl	"start_to_ready_s": 5.0	the same, started again

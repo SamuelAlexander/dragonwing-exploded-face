@@ -1,0 +1,27 @@
+{
+ "what": "median ms per call, Mac CPU (LiteRT with XNNPACK), other jobs were running; not NPU times",
+ "machine": "macOS-26.6.2-arm64-arm-64bit",
+ "threads": 4,
+ "frames": 30,
+ "clip": "take1719.mp4",
+ "start_s": 1.0,
+ "landmarks": "google",
+ "median_ms": {
+  "face_det_lite": 12.16,
+  "mediapipe_selfie": 2.24,
+  "depth_anything_v2": 493.66,
+  "face landmarks": 4.18,
+  "face_blendshapes": 1.02,
+  "facemap_3dmm": 2.23,
+  "eyegaze (one eye)": 16.95,
+  "sixd_repnet": 67.39,
+  "face_attrib_net": 19.57,
+  "whole frame": 660.44
+ },
+ "frames_without_a_face": 0,
+ "landmark_tracker_restarts": 0,
+ "depth_range": [
+  0.12985815107822418,
+  5.467657089233398
+ ]
+}

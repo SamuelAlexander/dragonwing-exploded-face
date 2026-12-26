@@ -1,0 +1,16 @@
+scripts/check_glue.py's measures on the film's take (data/free, NPU recording, 26 Dec 2026). HRNetFace did not run on it: its pairs are left out.
+Percent of the distance between the eye centers.
+1034/1034 frames with a face, eye distance 158.8 px
+MediaPipe mesh / FaceMap 68      median  5.03 p95 12.69 limit 6.0/12.0 MISS  worst chin
+MediaPipe mesh / EyeGaze         median  3.76 p95  5.95 limit 6.0/12.0 ok  worst eye R inner
+MediaPipe mesh / Face-Det-Lite   median  7.16 p95 19.36 limit 10.0/25.0 ok  worst mouth L
+FaceMap 68 / EyeGaze             median  3.54 p95  6.99 limit 6.0/12.0 ok  worst eye L outer
+FaceMap 68 / Face-Det-Lite       median  6.19 p95 19.47 limit 10.0/25.0 ok  worst mouth L
+EyeGaze / Face-Det-Lite          median  6.26 p95 11.29 limit 10.0/25.0 ok  worst eye L
+lag box frames 0.25 limit 1.0 ok
+lag five frames 0.25 limit 1.0 ok
+lag mesh frames 0.2 limit 1.0 ok
+lag p68 frames 0.25 limit 1.0 ok
+lag eyes frames 0.2 limit 1.0 ok
+lag mesh blink frames 0.3 limit 1.0 ok
+lag eyes blink frames 0.3 limit 1.0 ok

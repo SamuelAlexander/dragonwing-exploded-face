@@ -1,0 +1,10 @@
+// The open view on frames from across a clip, with the unsure rule at work:  node tools/across.mjs /data/sample02 out.jpg [every seconds=0.75] [from] [to] [depth|gaze]
+// Under each picture: seconds, how sure (1 = layers out), distance between the two landmark models (% of the face), head turn (degrees).
+import { writeFileSync } from "node:fs"; import { open } from "./shot.mjs";
+const [clip, out, every = 0.75, from = 0, to = 1e9, depth = 0] = process.argv.slice(2); const { p, close } = await open(8300 + (process.pid % 400));
+const url = await p.evaluate(async ([clip, every, from, to, depth, gaze]) => {
+  const { signs } = await import("/web/js/sure.js"); const { n, fps } = await info(clip), T = await trusted(clip), F = []; for (let t = +from; t < Math.min(+to, n / fps); t += +every) F.push(Math.round(t * fps));
+  const C = 5, w = 512, h = 288, c = new OffscreenCanvas(C * w, Math.ceil(F.length / C) * (h + 20)), x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.font = "14px Menlo"; x.fillStyle = "#000";
+  for (let k = 0; k < F.length; k++) { const f = F[k]; if (f >= n) break; await still({ look: "bench", clip, f, w: 1024, h: 576, samples: 2, trust: true, ...(depth ? { s: { depth: 1, view: { yaw: -32, pitch: 7, half: 0.68, x: 0.16, y: -0.03, z: 0.48, fov: 24 } }, on: { p68: 0, mesh: 0, head: 0 } } : gaze ? { on: { eyes: 1, gaze: 1 } } : {}) }); const X = (k % C) * w, Y = Math.floor(k / C) * (h + 20); x.drawImage(document.getElementById("c"), X, Y, w, h); const s = signs(window.record(f)); x.fillText(`${(f / fps).toFixed(1)} s  sure ${T[f].sure.toFixed(2)}  apart ${s.apart.toFixed(1)}  turn ${s.turn.toFixed(0)}${s.ok ? "" : "  no face"}`, X + 6, Y + h + 15); }
+  const b = await c.convertToBlob({ type: "image/jpeg", quality: 0.85 }); return await new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(b); });
+}, [clip, every, from, to, +(depth === "1" || depth === "depth"), depth === "gaze"]); writeFileSync(out, Buffer.from(url.split(",")[1], "base64")); await close();

@@ -1,0 +1,9 @@
+// The sequence as a film:  node tools/render.mjs out.mp4 [--look wide|tall|bench] [--from 0] [--to 21.3] [--samples 12] [--w 1920] [--h 1080] [--clip /data/sample-gaze]
+// Frames for a look at the transitions:  --stills 1.2,2.0,3.5 --dir folder
+import { spawn } from "node:child_process"; import { writeFileSync, mkdirSync } from "node:fs"; import { open, grab } from "./shot.mjs";
+const a = process.argv.slice(2), arg = (k, d) => { const i = a.indexOf("--" + k); return i < 0 ? d : a[i + 1]; }; const out = a[0], look = arg("look", "wide"), w = +arg("w", 1920), h = +arg("h", 1080), samples = +arg("samples", 12), clip = arg("clip", "/data/sample-gaze"), sub = +arg("sub", 6), t0 = +arg("t0", 0);
+const { p, close } = await open(8980 + (process.pid % 900)); const { fps } = await p.evaluate((c) => info(c), clip); const opt = { look, w, h, samples, sub, clip, t0 };
+if (arg("stills")) { const d = arg("dir", "."); mkdirSync(d, { recursive: true }); for (const t of arg("stills").split(",").map(Number)) { await p.evaluate((o) => at(o), { ...opt, t }); writeFileSync(`${d}/${look}-${t.toFixed(2)}.jpg`, await grab(p, "image/jpeg", 0.9)); } }
+else { const from = +arg("from", 0), to = +arg("to", 21.3), ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-framerate", String(fps), "-c:v", "mjpeg", "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", arg("crf", "16"), "-pix_fmt", "yuv420p", "-movflags", "+faststart", out], { stdio: ["pipe", "inherit", "inherit"] });
+  const n = Math.round((to - from) * fps), s0 = Date.now(); for (let i = 0; i < n; i++) { await p.evaluate((o) => at(o), { ...opt, t: from + i / fps }); if (!ff.stdin.write(await grab(p, "image/jpeg", 0.96))) await new Promise((r) => ff.stdin.once("drain", r)); if (i % 60 === 0) console.log(`${i}/${n} ${((Date.now() - s0) / 1000).toFixed(0)} s`); } ff.stdin.end(); await new Promise((r) => ff.on("close", r)); }
+await close();

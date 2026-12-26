@@ -1,0 +1,7 @@
+// Stills:  node tools/shot.mjs shots.json     shots.json: [{"out":"x.png","look":"bench","f":180,"w":1920,"h":1080,"samples":32}]
+import { chromium } from "playwright-core"; import { readFileSync, writeFileSync } from "node:fs"; import { serve } from "./serve.mjs";
+export async function open(port) { const srv = await serve(port); const b = await chromium.launch({ channel: "chrome", headless: true, args: ["--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist", "--force-color-profile=srgb"] });
+  const p = await b.newPage({ viewport: { width: 640, height: 360 } }); p.on("console", (m) => { if (["error", "warning"].includes(m.type())) console.error(m.text().slice(0, 900)); }); p.on("pageerror", (e) => console.error(String(e.stack).slice(0, 900)));
+  await p.goto(`http://localhost:${port}/web/`); await p.waitForFunction("window.ready", null, { timeout: 60000 }); return { p, close: async () => { await b.close(); srv.close(); } }; }
+export const grab = async (p, type = "image/png", q = 1) => Buffer.from((await p.evaluate(([t, q]) => document.getElementById("c").toDataURL(t, q), [type, q])).split(",")[1], "base64");
+if (process.argv[1] === new URL(import.meta.url).pathname) { const { p, close } = await open(8771 + (process.pid % 200)); for (const o of JSON.parse(readFileSync(process.argv[2]))) { await p.evaluate((o) => still(o), o); writeFileSync(o.out, await grab(p, o.out.endsWith("jpg") ? "image/jpeg" : "image/png", 0.93)); console.log(o.out); } await close(); }

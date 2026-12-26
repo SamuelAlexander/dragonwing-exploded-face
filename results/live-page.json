@@ -1,0 +1,11 @@
+{
+ "what": "live page, view open, headless Chrome 1280 x 720 on this Mac's GPU",
+ "seconds": 20,
+ "pictures_per_s": 60,
+ "results_per_s": 14.5,
+ "lowest": {
+  "pictures": 60,
+  "results": 13
+ },
+ "mac_idle_before_percent": 95
+}
