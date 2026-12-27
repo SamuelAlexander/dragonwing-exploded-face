@@ -133,7 +133,7 @@ Then start the live version on the board, with the clip as the camera:
 
 The first start took 19 s on my board, while the NPU prepared the models. After that they come from a cache, and a start takes 5 s.
 
-The models run on the board, and your computer draws the picture. On your computer, open a tunnel to the board. In a second terminal, start the page's server, unless it's still running from Step 1:
+The models run on the board, and your computer draws the picture, so ignore the address the board prints. On your computer, open a tunnel to the board. In a second terminal, start the page's server, unless it's still running from Step 1:
 
 ```bash
 ssh -N -L 8780:localhost:8780 ubuntu@<your board>
@@ -151,7 +151,7 @@ Open http://localhost:8770/web/?live&feed=8780 and press Space. The view opens, 
 
 **A real camera:** `--source 0` takes `/dev/video0`. If Qualcomm's IMSDK is installed, a USB webcam is often `/dev/video2`, so that's `--source 2`. I haven't tried a webcam yet. All my runs, live ones included, used a recorded clip.
 
-> **Gotcha:** the board can draw the page too, but its Firefox comes as a snap package and draws on the CPU in there. `scripts/board_page.py` starts the same Firefox outside the snap, where it finds the GPU. That's how I measured the page.
+> **Gotcha:** the board can draw the page too, but its Firefox comes as a snap package and draws on the CPU in there. `scripts/board_page.py` starts the same Firefox outside the snap, where it finds the GPU. That's how I measured the page. It needs three.js there: first run `scp -r node_modules ubuntu@<your board>:dragonwing-exploded-face/` on your computer.
 
 > **Gotcha:** the float version of Face Attributes gives wrong answers on this NPU, without any error. The 8-bit version is fine, and the script picks it for you.
 
