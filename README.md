@@ -155,7 +155,7 @@ Open http://localhost:8770/web/?live&feed=8780 and press Space. The view opens, 
 
 > **Gotcha:** the float version of Face Attributes gives wrong answers on this NPU, without any error. The 8-bit version is fine, and the script picks it for you.
 
-> **Gotcha:** stop the live version with Ctrl+C, never with `kill -9`. Otherwise the memory of the NPU stays taken until the next reboot.
+> **Gotcha:** stop the live version with Ctrl+C, never with `kill -9`. Up to kernel 6.8.0-1093, the memory of the NPU otherwise stays taken until the next reboot. 6.8.0-1096 frees it.
 
 ## How fast is it?
 
@@ -189,7 +189,7 @@ A few more limits:
 
 ## What it doesn't do
 
-There is no guess about emotion, age, sex or who you are. Nothing from the live view is stored. The scripts can also run a face recognition model that returns 128 numbers for a face, but no layer shows it and it's off by default. If you switch it on with `--all`, do that with your own face or ask first: those numbers can identify a person.
+There is no guess about emotion, age, sex or who you are. Nothing from the live view is stored. The scripts can also run a face recognition model that returns 128 numbers for a face, but no layer shows it and it's off by default. If you switch it on with `--all`, do that with your own face or ask first: those numbers can identify a person. Its files aren't part of the normal download: run `.venv/bin/python scripts/fetch_models.py --all` first.
 
 ## Credits
 
